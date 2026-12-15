@@ -17,43 +17,43 @@
 
 ## Três amigos, uma empresa
 
-O **3** se lê *three*, e soa como **"tri"**, o jeito gaúcho de dizer que algo é excelente. A 3Code vive nesse cruzamento: **raiz do Rio Grande do Sul, precisão de engenharia de software.**
+O **3** se lê *three* e soa como **"tri"**, o jeito gaúcho de dizer que algo é excelente. Daí a 3Code: **raiz do Rio Grande do Sul, precisão de engenharia de software.**
 
-Somos uma casa de engenharia formada por três sócios que colocam a mão no código todos os dias. Quem te atende é quem escreve o código: ninguém repassa seu projeto pra um estagiário nem some atrás de uma central de atendimento.
+Somos uma casa de engenharia de três sócios que escrevem código todo dia. Quem te atende é quem escreve o código. Seu projeto não vai pra um estagiário nem pra uma central de atendimento.
 
 ## O que a gente faz
 
 | Serviço | Na prática |
 |---|---|
-| **Sistemas sob medida** | ERPs internos, portais, painéis de gestão e automações que tiram a planilha das costas da equipe |
-| **Aplicativos móveis** | Apps iOS e Android com a mesma base de código, publicação nas lojas e atualizações sem dor de cabeça |
-| **Sites e e-commerce** | Presença digital rápida, encontrável no Google e pronta pra vender |
-| **Integrações e APIs** | Seus sistemas conversando entre si: ERP, meios de pagamento, marketplaces, WhatsApp, nota fiscal |
+| **Sistemas sob medida** | ERPs internos, portais, painéis de gestão e automações que substituem planilhas da equipe |
+| **Aplicativos móveis** | Apps iOS e Android com a mesma base de código, publicação nas lojas e atualizações |
+| **Sites e e-commerce** | Sites rápidos, encontráveis no Google e prontos pra vender |
+| **Integrações e APIs** | Seus sistemas trocando dados entre si: ERP, meios de pagamento, marketplaces, WhatsApp, nota fiscal |
 | **Cloud e DevOps** | Infraestrutura enxuta, deploy automatizado e monitoramento |
-| **Sustentação e evolução** | Já tem sistema rodando? A gente assume, organiza a casa e paga a dívida técnica |
+| **Sustentação e evolução** | Já tem sistema rodando? A gente assume, organiza o código e corrige o que ficou mal feito |
 
 ## Cinco passos, zero surpresa
 
-O mesmo caminho em todo projeto, do primeiro café até o sistema no ar.
+O mesmo caminho em todo projeto, da primeira conversa até o sistema no ar.
 
 | | Etapa | O que acontece |
 |:---:|---|---|
-| `01` | **Entender o problema** | Uma conversa de verdade, sem apresentação decorada. A gente escuta a operação e pergunta o que ninguém perguntou. |
-| `02` | **Escopo e preço** | Documento claro do que entra, do que fica de fora, de prazo e de valor. Sem letra miúda. |
-| `03` | **Protótipo antes do código** | Telas navegáveis pra você aprovar. Mudar um botão no desenho custa minutos; no código, dias. |
-| `04` | **Entregas a cada 2 semanas** | Você acompanha versões funcionando desde o começo. Nada de sumir três meses e reaparecer com surpresa. |
-| `05` | **No ar e acompanhado** | Subimos, treinamos seu time e ficamos de olho. Depois, evolução contínua se você quiser. |
+| `01` | **Entender o problema** | Uma conversa, sem apresentação decorada. A gente escuta como sua operação funciona e faz as perguntas que faltam. |
+| `02` | **Escopo e preço** | Documento com o que entra, o que fica de fora, prazo e valor. Sem letra miúda. |
+| `03` | **Protótipo antes do código** | Telas navegáveis pra você aprovar. Mudar um botão no protótipo custa minutos; no código, dias. |
+| `04` | **Entregas a cada 2 semanas** | Você vê versões funcionando desde o começo, não só no fim do projeto. |
+| `05` | **No ar e acompanhado** | A gente publica, treina seu time e acompanha. Depois, evolução contínua se você quiser. |
 
 ## Por que a 3Code
 
-- **Três revisões, um código.** Nada sobe sem passar pelo olho dos outros dois sócios.
-- **Prazo é compromisso.** Se um risco aparece, você fica sabendo na hora, com o plano junto.
+- **Três revisões, um código.** Nada sobe sem revisão dos outros dois sócios.
+- **Prazo é compromisso.** Se aparece um risco, você sabe na hora, junto com o plano.
 - **Português, não jargão.** "O servidor caiu" em vez de "instabilidade na infraestrutura". Você decide melhor quando entende.
 - **Sem refém de fornecedor.** Repositório, servidores e senhas ficam no nome da sua empresa.
 
 ## Ferramenta boa é a que resolve
 
-Tecnologia madura, com comunidade grande e gente disponível no mercado, pra você nunca ficar preso a uma escolha nossa.
+Tecnologia madura, com comunidade grande e gente disponível no mercado. Assim você nunca fica preso a uma escolha nossa.
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-1E4B39?style=for-the-badge&logo=typescript&logoColor=F8F7F2" alt="TypeScript" />
@@ -91,11 +91,11 @@ Tecnologia madura, com comunidade grande e gente disponível no mercado, pra voc
   </tr>
 </table>
 
-O nosso símbolo conta a mesma história: um **3** feito de três fitas entrelaçadas, uma por fundador, nas cores da bandeira gaúcha. Nenhuma se sustenta sem as outras duas.
+O símbolo: um **3** de três fitas entrelaçadas, uma por fundador, nas cores da bandeira gaúcha. Nenhuma se sustenta sem as outras duas.
 
 ## Bora tomar um café? O chimarrão a gente leva.
 
-Conta o que você precisa resolver, mesmo que ainda esteja meio solto na cabeça. A gente responde em até 1 dia útil.
+Conta o que você precisa resolver, mesmo que a ideia ainda esteja solta. A gente responde em até 1 dia útil.
 
 **[tricode.tech](https://tricode.tech)** · **[contato@tricode.tech](mailto:contato@tricode.tech)** · **[WhatsApp](https://wa.me/5554992446581)**
 

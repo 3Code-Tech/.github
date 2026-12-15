@@ -15,4 +15,4 @@ Closes #
 - [ ] O CI está verde e rodei o projeto localmente
 - [ ] O card no vault está atualizado (status e link da issue)
 - [ ] Nenhum token, senha ou chave fora do `.env`
-- [ ] Mudança visual: conferi nos temas Dia e Noite e usei só tokens do Design System
+- [ ] Mudança visual: conferi nos temas Claro e Escuro e usei só tokens do Design System
