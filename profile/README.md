@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://tricode.tech"><img src="https://img.shields.io/badge/site-tricode.tech-1E4B39?style=flat-square" alt="Site tricode.tech" /></a>
-  <a href="mailto:contato@tricode.tech"><img src="https://img.shields.io/badge/e--mail-contato%40tricode.tech-1E4B39?style=flat-square" alt="E-mail contato@tricode.tech" /></a>
+  <a href="mailto:adm@tricode.tech"><img src="https://img.shields.io/badge/e--mail-adm%40tricode.tech-1E4B39?style=flat-square" alt="E-mail adm@tricode.tech" /></a>
   <a href="https://wa.me/5554992446581"><img src="https://img.shields.io/badge/WhatsApp-falar%20com%20a%20gente-1E4B39?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <img src="https://img.shields.io/badge/Pelotas-RS-B1985B?style=flat-square" alt="Pelotas, RS" />
 </p>
@@ -97,7 +97,7 @@ O símbolo: um **3** de três fitas entrelaçadas, uma por fundador, nas cores d
 
 Conta o que você precisa resolver, mesmo que a ideia ainda esteja solta. A gente responde em até 1 dia útil.
 
-**[tricode.tech](https://tricode.tech)** · **[contato@tricode.tech](mailto:contato@tricode.tech)** · **[WhatsApp](https://wa.me/5554992446581)**
+**[tricode.tech](https://tricode.tech)** · **[adm@tricode.tech](mailto:adm@tricode.tech)** · **[WhatsApp](https://wa.me/5554992446581)**
 
 <br />
 
